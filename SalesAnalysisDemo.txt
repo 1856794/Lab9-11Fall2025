@@ -1,0 +1,10 @@
+Enter file name: SalesData.txt
+Week 1: Weekly Sales = $27,461.00, Daily Avg = $3,923.00
+Week 2: Weekly Sales = $12,058.34, Daily Avg = $1,722.62
+Week 3: Weekly Sales = $35,000.00, Daily Avg = $5,000.00
+Week 4: Weekly Sales = $12,092.75, Daily Avg = $1,727.54
+
+Total Sales: $86,612.09
+Average Weekly Sales; $21,653.02
+Minimum Sales Week: Week 2: $12,058.34
+Maximum Sales Week: Week 3: $35,000.00
